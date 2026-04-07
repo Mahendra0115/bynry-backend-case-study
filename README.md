@@ -44,6 +44,11 @@ pip install -r requirements.txt
 python app.py
 ```
 
+
+## Submission Links
+- GitHub Repository: https://github.com/Mahendra0115/bynry-backend-case-study
+- Google Doc Response:  https://docs.google.com/document/d/1WpOJDKpgW_BZXgpNvwP6rQBsvQzdWkr6ahNO8MFa8Zs/edit?usp=sharing
+
 ## Notes
 - This repository is structured to make the reasoning easy to review during the live discussion.
 - The focus is clarity, correctness, and production-oriented thinking rather than building a full enterprise application in the case-study time window.
