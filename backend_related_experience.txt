@@ -1,0 +1,1 @@
+Built backend applications using Java, Spring Boot, Spring Security, Hibernate/JPA, and REST APIs. Worked on authentication, user management, API gateway, and microservices-based projects. Familiar with MySQL/PostgreSQL, Git, Postman, and backend debugging. Also practiced database design and API development.

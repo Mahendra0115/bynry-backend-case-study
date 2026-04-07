@@ -1,0 +1,14 @@
+Google Form quick fill guide
+
+Full Name: Mahendra Singh
+Email Address: Your email address
+Phone Number: Your phone number
+University/College: Your college name
+Major/Field of Study: B.Tech in Computer Science and Engineering
+Expected Graduation Date: Your graduation month/year
+Current GPA: Your GPA/CGPA
+Backend Related Projects or Experience: Use the text from backend_related_experience.txt
+Case Study Solution Repository URL: Paste your public GitHub repo URL here
+Earliest start date: Immediately (or your actual earliest date)
+Your Location: Ahmedabad, Gujarat, India (or your current city)
+Updated Resume: Upload your latest resume PDF
